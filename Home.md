@@ -10,17 +10,17 @@ WordpressAuth is a <a href="https://github.com/simplesamlphp/simplesamlphp">Simp
 
 ## Content
 
-- [Requirements](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#requirements)
-- [Installation](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#installation)
-  - [Download](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#download)
-     - [cURL](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#curl)
-     - [wget](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#wget)
-     - [git](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#git)
-  - [Enable Module](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#enable-module)
-  - [Adding database credentials](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#adding-database-credentials)
-  - [Switch authentication source](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#switch-authentication-source)
-- [Testing](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#testing)
-- [Credits](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#credits)
+- [Requirements](#requirements)
+- [Installation](#installation)
+  - [Download](#download)
+     - [cURL](#curl)
+     - [wget](#wget)
+     - [git](#git)
+  - [Enable Module](#enable-module)
+  - [Adding database credentials](#adding-database-credentials)
+  - [Switch authentication source](#switch-authentication-source)
+- [Testing](#testing)
+- [Credits](#credits)
 
 ---
 
