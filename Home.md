@@ -10,17 +10,17 @@ WordpressAuth is a <a href="https://github.com/simplesamlphp/simplesamlphp">Simp
 
 ## Content
 
-- [Requirements](#requirements)
-- [Installation](#installation)
-  - [Download](#download)
-     - [cURL](#curl)
-     - [wget](#wget)
-     - [git](#git)
-  - [Enable Module](#enable-module)
-  - [Adding database credentials](#adding-database-credentials)
-  - [Switch authentication source](#switch-authentication-source)
-- [Testing](#testing)
-- [Credits](#credits)
+- [Requirements](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#requirements)
+- [Installation](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#installation)
+  - [Download](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#download)
+     - [cURL](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#curl)
+     - [wget](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#wget)
+     - [git](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#git)
+  - [Enable Module](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#enable-module)
+  - [Adding database credentials](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#adding-database-credentials)
+  - [Switch authentication source](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#switch-authentication-source)
+- [Testing](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#testing)
+- [Credits](https://github.com/disisto/simplesamlphp-wordpressauth/wiki#credits)
 
 ---
 
@@ -35,6 +35,8 @@ WordpressAuth is a <a href="https://github.com/simplesamlphp/simplesamlphp">Simp
 
 *Backward compatible.
 
+---
+
 ## Installation
 
 When authentication occurs, the visitor is redirected to the Identity Provider (IdP) for login. Therefore, upload the `wordpressauth` folder and its contents into the module folder on your IdP.
@@ -42,6 +44,8 @@ When authentication occurs, the visitor is redirected to the Identity Provider (
 ```/var/simplesamlphp/modules/```
 
 This is the default installation path. If your path is different, select the appropriate path.
+
+---
 
 #### Download
 
@@ -96,6 +100,8 @@ Move the desired folder to the correct path<br>
 Delete the unnecessary files<br>
 ```sudo rm -R simplesamlphp-wordpressauth/```<br>
 
+---
+
 ### Enable Module
 
 In order to enable the module, we need to adjust the config.php and adjust the following entry:
@@ -132,6 +138,8 @@ Enable module:
 
 Disable module:
 ```sudo sed -i "/'wordpressauth' => true/d" /var/simplesamlphp/config/config.php```
+
+---
 
 ### Adding database credentials
 
@@ -179,6 +187,8 @@ Similarly, within the ```wp-config.php``` file, identify the entry for the datab
 
 Lastly, in your ```wp-config.php``` file, locate the entry for the database password and replace ```<DATABASE PASSWORD>``` with the accurate database password associated with your WordPress installation.
 
+---
+
 ### Switch authentication source
 
 Now we just need to tell the Identity Provider (IdP) to use our new authentication source for the next login.
@@ -203,6 +213,8 @@ Switch to ```example-userpass```:
 
 
 Congratulations! 🎉 If you now request the login prompt, you will authenticate against your WordPress database.
+
+---
 
 ## Testing
 
